@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: nginx-frontend
-  namespace: H9JYWA
+  namespace: h9jywa
 spec:
   replicas: 1
   selector:

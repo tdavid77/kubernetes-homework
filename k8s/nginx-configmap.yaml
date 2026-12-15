@@ -2,7 +2,7 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: nginx-config
-  namespace: H9JYWA
+  namespace: h9jywa
 data:
   nginx.conf: |
     server {

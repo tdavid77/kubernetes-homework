@@ -2,7 +2,7 @@ apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:
   name: python-hpa
-  namespace: H9JYWA
+  namespace: h9jywa
 spec:
   scaleTargetRef:
     apiVersion: apps/v1

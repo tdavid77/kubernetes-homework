@@ -2,7 +2,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: nginx-frontend
-  namespace: H9JYWA
+  namespace: h9jywa
 spec:
   type: NodePort
   selector:
